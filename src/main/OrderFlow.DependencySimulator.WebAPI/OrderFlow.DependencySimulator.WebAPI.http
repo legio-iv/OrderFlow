@@ -1,0 +1,18 @@
+﻿@OrderFlow.DependencySimulator.WebAPI_HostAddress = https://localhost:7076
+@ProductId = 1
+
+GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/pricing/products/{{ProductId}}
+
+###
+
+GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/inventory/products/{{ProductId}}
+
+###
+
+GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/recommendations/products/{{ProductId}}
+
+###
+
+GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/catalog/products/{{ProductId}}
+
+###
