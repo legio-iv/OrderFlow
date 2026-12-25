@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="main/OrderFlow.Contracts/OrderFlow.Contracts.csproj" Id="5e3838ad-da95-4d8e-83e3-1fa733f9af6a" />
+  <Project Path="main/OrderFlow.DependencySimulator/OrderFlow.DependencySimulator.csproj" Id="4090329a-dab7-4c2e-91b5-cfe7dafd39f9" />
   <Project Path="main/OrderFlow.WebAPI/OrderFlow.WebAPI.csproj" />
+  <Project Path="tests/OrderFlow.WebAPI.IntegrationTests/OrderFlow.WebAPI.IntegrationTests.csproj" Id="56d89915-2ddb-4925-9c89-1c062ba26ccf" />
 </Solution>
