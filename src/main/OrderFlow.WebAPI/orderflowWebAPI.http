@@ -1,0 +1,8 @@
+@OrderFlow.WebAPI_HostAddress = https://localhost:7102
+@ProductId = 1
+
+GET {{OrderFlow.WebAPI_HostAddress}}/orders/preview/{{ProductId}}
+Accept: application/json
+
+###
+
