@@ -16,3 +16,14 @@ GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/recommendatio
 GET {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/catalog/products/{{ProductId}}
 
 ###
+POST {{OrderFlow.DependencySimulator.WebAPI_HostAddress}}/simulator/payments/authorizations
+Content-Type: application/json
+Accept: application/json
+x-idempotency.key: ipsum-lorem
+
+{
+  "orderId": "",
+  "amount": 25.50,
+  "currency": "eur"
+}
+###

@@ -1,8 +1,11 @@
 <Solution>
   <Folder Name="/tests/">
-    <Project Path="tests/OrderFlow.WebAPI.IntegrationTests/OrderFlow.WebAPI.IntegrationTests.csproj" Id="56d89915-2ddb-4925-9c89-1c062ba26ccf" />
+    <Project Path="tests/OrderFlow.Resilience.IntegrationTests/OrderFlow.Resilience.IntegrationTests.csproj" Id="6b02b37f-3759-4f45-abcb-c8fc3fed4f09" />
+    <Project Path="tests/OrderFlow.Resilience.UnitTests/OrderFlow.Resilience.UnitTests.csproj" Id="59028633-77bb-452c-8843-6fecbf22c3fe" />
   </Folder>
   <Project Path="main/OrderFlow.Contracts/OrderFlow.Contracts.csproj" Id="5e3838ad-da95-4d8e-83e3-1fa733f9af6a" />
   <Project Path="main/OrderFlow.DependencySimulator.WebAPI/OrderFlow.DependencySimulator.WebAPI.csproj" />
+  <Project Path="main/OrderFlow.Resilience/OrderFlow.Resilience.csproj" Id="585ffd39-bf5b-41aa-a5d1-5d386ccd6140" />
+  <Project Path="main/OrderFlow.Services/OrderFlow.Services.csproj" Id="6e0b5d2b-7228-4927-a1c4-a5701bce0f91" />
   <Project Path="main/OrderFlow.WebAPI/OrderFlow.WebAPI.csproj" />
 </Solution>

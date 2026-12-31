@@ -1,8 +1,23 @@
 @OrderFlow.WebAPI_HostAddress = https://localhost:7102
-@ProductId = 1
+@productId = 1001
+@postalCode = 28043
 
-GET {{OrderFlow.WebAPI_HostAddress}}/orders/preview/{{ProductId}}
+GET {{OrderFlow.WebAPI_HostAddress}}/orders/preview/{{productId}}
 Accept: application/json
 
+###
+GET {{OrderFlow.WebAPI_HostAddress}}/shipping/quote/{{postalCode}}
+Accept: application/json
+
+###
+POST {{OrderFlow.WebAPI_HostAddress}}/orders/payment/authorize
+Content-Type: application/json
+Accept: application/json
+
+{
+  "orderId": "fuchetes",
+  "amount": 23.60,
+  "currency": "eur"
+}
 ###
 
