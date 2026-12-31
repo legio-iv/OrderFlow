@@ -1,4 +1,4 @@
-﻿namespace OrderFlow.Contracts; 
+﻿namespace OrderFlow.Contracts.OrderPreview; 
 public sealed record PriceResponse(
     int ProductId,
     decimal Amount,
